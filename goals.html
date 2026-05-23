@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>ForeverPaid | Goals</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+
+    <aside class="sidebar">
+      <h2>ForeverPaid</h2>
+      <p>Discipline creates consistency.</p>
+
+      <ul>
+        <li><a href="index.html">Dashboard</a></li>
+        <li><a href="trades.html">Trades</a></li>
+        <li><a href="analytics.html">Analytics</a></li>
+        <li><a href="psychology.html">Psychology</a></li>
+        <li class="active"><a href="goals.html">Goals</a></li>
+        <li><a href="settings.html">Settings</a></li>
+      </ul>
+    </aside>
+
+    <main class="main">
+
+      <section class="top-section">
+        <div>
+          <h1>Goals</h1>
+          <p>Track your profit targets and discipline goals.</p>
+        </div>
+      </section>
+
+      <section class="dashboard">
+        <div class="card">
+          <h3>Monthly Goal</h3>
+          <p id="monthlyGoalDisplay">$0.00</p>
+        </div>
+
+        <div class="card profit">
+          <h3>Current P/L</h3>
+          <p id="currentPL">$0.00</p>
+        </div>
+
+        <div class="card">
+          <h3>Progress</h3>
+          <p id="goalProgress">0%</p>
+        </div>
+
+        <div class="card">
+          <h3>Remaining</h3>
+          <p id="remainingGoal">$0.00</p>
+        </div>
+      </section>
+
+      <section class="goal-section">
+        <div class="goal-card">
+          <div class="goal-header">
+            <div>
+              <h2>Monthly Profit Goal</h2>
+              <p>Set a target and track how close you are.</p>
+            </div>
+
+            <input type="number" id="goalInput" placeholder="Goal e.g. 500">
+          </div>
+
+          <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+
+          <p class="goal-text" id="goalText">$0.00 / $0.00</p>
+        </div>
+      </section>
+
+      <section class="analytics-card">
+        <h2>Discipline Goal</h2>
+
+        <div class="discipline-box">
+          <p>Your goal is to keep more trades under <strong>Disciplined</strong> than emotional categories like FOMO, Fearful, or Revenge Trade.</p>
+
+          <div class="discipline-stats">
+            <div>
+              <h3>Disciplined Trades</h3>
+              <p id="disciplinedCount">0</p>
+            </div>
+
+            <div>
+              <h3>Emotional Trades</h3>
+              <p id="emotionalCount">0</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script src="goals.js"></script>
+</body>
+</html>

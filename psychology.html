@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>ForeverPaid | Psychology</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+
+    <aside class="sidebar">
+      <h2>ForeverPaid</h2>
+      <p>Discipline creates consistency.</p>
+
+      <ul>
+        <li><a href="index.html">Dashboard</a></li>
+        <li><a href="trades.html">Trades</a></li>
+        <li><a href="analytics.html">Analytics</a></li>
+        <li class="active"><a href="psychology.html">Psychology</a></li>
+        <li><a href="goals.html">Goals</a></li>
+        <li><a href="settings.html">Settings</a></li>
+      </ul>
+    </aside>
+
+    <main class="main">
+
+      <section class="top-section">
+        <div>
+          <h1>Psychology</h1>
+          <p>Study how your mindset affects your trading results.</p>
+        </div>
+      </section>
+
+      <section class="dashboard">
+        <div class="card">
+          <h3>Best Mindset</h3>
+          <p id="bestMindset">None</p>
+        </div>
+
+        <div class="card">
+          <h3>Worst Mindset</h3>
+          <p id="worstMindset">None</p>
+        </div>
+
+        <div class="card">
+          <h3>Disciplined Trades</h3>
+          <p id="disciplinedTrades">0</p>
+        </div>
+
+        <div class="card">
+          <h3>Emotional Trades</h3>
+          <p id="emotionalTrades">0</p>
+        </div>
+      </section>
+
+      <section class="analytics-card">
+        <h2>Mindset Breakdown</h2>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Mindset</th>
+              <th>Trades</th>
+              <th>Wins</th>
+              <th>Losses</th>
+              <th>Total P/L</th>
+              <th>Win Rate</th>
+            </tr>
+          </thead>
+
+          <tbody id="psychologyBreakdown"></tbody>
+        </table>
+      </section>
+
+    </main>
+  </div>
+
+  <script src="psychology.js"></script>
+</body>
+</html>

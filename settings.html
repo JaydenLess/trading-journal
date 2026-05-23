@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>ForeverPaid | Settings</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+
+    <aside class="sidebar">
+      <h2>ForeverPaid</h2>
+      <p>Discipline creates consistency.</p>
+
+      <ul>
+        <li><a href="index.html">Dashboard</a></li>
+        <li><a href="trades.html">Trades</a></li>
+        <li><a href="analytics.html">Analytics</a></li>
+        <li><a href="psychology.html">Psychology</a></li>
+        <li><a href="goals.html">Goals</a></li>
+        <li class="active"><a href="settings.html">Settings</a></li>
+      </ul>
+    </aside>
+
+    <main class="main">
+
+      <section class="top-section">
+        <div>
+          <h1>Settings</h1>
+          <p>Manage your ForeverPaid data and preferences.</p>
+        </div>
+      </section>
+
+      <section class="settings-grid">
+
+        <div class="settings-card">
+          <h2>Data Management</h2>
+          <p>Clear your saved trades and reset your dashboard data.</p>
+
+          <button id="clearTradesBtn" class="danger-btn">Clear All Trades</button>
+        </div>
+
+        <div class="settings-card">
+          <h2>Goal Settings</h2>
+          <p>Reset your monthly profit goal back to zero.</p>
+
+          <button id="resetGoalBtn">Reset Monthly Goal</button>
+        </div>
+
+        <div class="settings-card">
+          <h2>Backup</h2>
+          <p>Export your saved trading data as a JSON file.</p>
+
+          <button id="exportBtn">Export Data</button>
+        </div>
+
+        <div class="settings-card">
+          <h2>ForeverPaid</h2>
+          <p>Your trading journal is saved locally in your browser using localStorage.</p>
+        </div>
+
+      </section>
+
+    </main>
+  </div>
+
+  <script src="settings.js"></script>
+</body>
+</html>

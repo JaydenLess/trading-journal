@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>ForeverPaid | Trades</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+
+    <aside class="sidebar">
+      <h2>ForeverPaid</h2>
+      <p>Discipline creates consistency.</p>
+
+      <ul>
+        <li><a href="index.html">Dashboard</a></li>
+        <li class="active"><a href="trades.html">Trades</a></li>
+        <li> <a href="analytics.html"> Analytics</a></li>
+        <li><a href="psychology.html"> Psychology</a></li>
+        <li><a href="goals.html">Goals</a></li>
+        <li><a href="settings.html">Settings</a></li>
+      </ul>
+    </aside>
+
+    <main class="main">
+
+      <section class="top-section">
+        <div>
+          <h1>Trade History</h1>
+          <p>Review, filter, and study every trade you have taken.</p>
+        </div>
+      </section>
+
+      <section class="filters-section">
+        <input type="text" id="searchInput" placeholder="Search asset e.g. BTC/USD">
+
+        <select id="typeFilter">
+          <option value="All">All Types</option>
+          <option value="Buy">Buy</option>
+          <option value="Sell">Sell</option>
+        </select>
+
+        <select id="psychologyFilter">
+          <option value="All">All Psychology</option>
+          <option value="Disciplined">Disciplined</option>
+          <option value="Confident">Confident</option>
+          <option value="Fearful">Fearful</option>
+          <option value="FOMO">FOMO</option>
+          <option value="Revenge Trade">Revenge Trade</option>
+          <option value="Overconfident">Overconfident</option>
+        </select>
+
+        <select id="strategyFilter">
+          <option value="All">All Strategies</option>
+          <option value="Breakout">Breakout</option>
+          <option value="Support/Resistance">Support/Resistance</option>
+          <option value="Scalping">Scalping</option>
+          <option value="Trend Continuation">Trend Continuation</option>
+          <option value="News Trade">News Trade</option>
+          <option value="Other">Other</option>
+        </select>
+      </section>
+
+      <section class="trade-history full-history">
+        <h2>All Trades</h2>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Asset</th>
+              <th>Type</th>
+              <th>Entry</th>
+              <th>Exit</th>
+              <th>Quantity</th>
+              <th>P/L</th>
+              <th>Psychology</th>
+              <th>Strategy</th>
+              <th>Notes</th>
+            </tr>
+          </thead>
+
+          <tbody id="fullTradeTable"></tbody>
+        </table>
+      </section>
+
+    </main>
+  </div>
+
+  <script src="trades.js"></script>
+</body>
+</html>
